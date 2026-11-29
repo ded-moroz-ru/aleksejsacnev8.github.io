@@ -3,7 +3,7 @@ const $ = s => document.querySelector(s);
 const POS = {l:24, c:50, r:76};
 let S, cur, typing = false, tm, full = "", logArr = [];
 
-const fresh = name => ({id:"start", name, bg:null, cast:"", aff:{kir:0,liz:0,dan:0,rom:0,sen:0}, f:{}});
+const fresh = name => ({id:"start", name, bg:null, cast:"", aff:{yar:0,kira:0,ilya:0,lesha:0,andr:0}, f:{}});
 const val = v => typeof v === "function" ? v(S) : v;
 const fmt = t => val(t).replace(/\{n\}/g, S.name);
 const apply = fx => { if (fx) for (const k in fx) S.aff[k] += fx[k]; };
